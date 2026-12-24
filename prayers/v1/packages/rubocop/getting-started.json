@@ -56,6 +56,62 @@
         "character_count": 482,
         "token_count": 50
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/rubocop/getting-started/0.1.1/rubocop-getting-started-0.1.1.praypkg",
+      "artifact_hash": "sha256:3bcc7d429eead84d4f0f291ca1f248339ffe72f152b4baa39b7c3714652be078",
+      "tree_hash": "sha256:d0b53e3fe2d6dba7168f9e9262bb73b6dcfabf8de8ca2fad79c7048f257ddf7f",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:153cf7c02e3ecaa12b53237df73c720f510439bd46e207f525b0aa6472b941b0",
+      "derived_metadata": {
+        "summary": "Install pray and consume this catalog from a Prayfile — Consumer install notes for this pray catalog.",
+        "topics": [
+          "software",
+          "pray",
+          "catalog",
+          "install",
+          "agents"
+        ],
+        "categories": [
+          "automation"
+        ],
+        "possible_effects": [
+          "reduces manual steps"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              8,
+              6,
+              10,
+              9,
+              13,
+              20,
+              10,
+              4,
+              6,
+              5,
+              5,
+              6,
+              15,
+              12,
+              8,
+              3
+            ]
+          }
+        ],
+        "file_count": 3,
+        "character_count": 1561,
+        "token_count": 140
+      }
     }
   ]
 }

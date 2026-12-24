@@ -1,6 +1,6 @@
 Package::Specification.new do |spec|
   spec.name = "rubocop/ruby-style"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Community Ruby Style Guide as pray fragment and skill"
   spec.description = "Agent-facing conversion of rubocop/ruby-style-guide."
   spec.authors = ["RuboCop contributors", "Prayfile"]
@@ -10,6 +10,7 @@ Package::Specification.new do |spec|
   spec.source_code_uri = "https://github.com/rubocop/ruby-style-guide"
   spec.prayfile_version = ">= 1.27"
   spec.files = [
+    "LICENSE",
     "README.md",
     "exports/guidance.md",
     "skills/ruby-style/SKILL.md",

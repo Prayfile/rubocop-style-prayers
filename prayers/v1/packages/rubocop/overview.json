@@ -56,6 +56,62 @@
         "character_count": 295,
         "token_count": 31
       }
+    },
+    {
+      "version": "0.1.1",
+      "artifact": "v1/artifacts/rubocop/overview/0.1.1/rubocop-overview-0.1.1.praypkg",
+      "artifact_hash": "sha256:43e6ce5f94ede19a376dbe752f628a6d54adab763048c6cb78095f9097eac147",
+      "tree_hash": "sha256:c88022c90e6318386d854f657711623bdbec50239a1cbedb699a05294cb1f562",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798129275,
+      "signature": "sha256:de4687f8525d0bb539687db47ace0b7b4d1bfe1d90045a78fb26e3869abcf1ad",
+      "derived_metadata": {
+        "summary": "Catalog of packages in this repository — Lists packages published by this repository.",
+        "topics": [
+          "software",
+          "copyright",
+          "without",
+          "catalog",
+          "copies"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              7,
+              4,
+              10,
+              9,
+              7,
+              19,
+              8,
+              3,
+              6,
+              6,
+              4,
+              8,
+              8,
+              12,
+              6,
+              4
+            ]
+          }
+        ],
+        "file_count": 3,
+        "character_count": 1374,
+        "token_count": 121
+      }
     }
   ]
 }

@@ -1,8 +1,16 @@
 Creative Commons Attribution 3.0 Unported
 
-Upstream guide: Ruby Style Guide
+Original work: Ruby Style Guide contributors
 https://github.com/rubocop/ruby-style-guide
 Licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+
+This package is an unofficial pray conversion of that guide.
+Changes: the AsciiDoc guide was converted to Markdown references, and
+standing rules were extracted into a pray fragment.
+This repository is not affiliated with or endorsed by the Ruby Style Guide
+contributors.
+
+Packaging files added by Prayfile are MIT. See the repository LICENSE-MIT.
 
 Packaging files added in this repository are MIT.
 See LICENSE-MIT.
