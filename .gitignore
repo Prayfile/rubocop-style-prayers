@@ -1,5 +1,6 @@
 .pray/
-.agents/
+.agents/*
+!.agents/project.md
 Prayfile.lock
 AGENTS.md
 *.praypkg
