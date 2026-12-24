@@ -1,0 +1,71 @@
+{
+  "name": "rubocop/ruby-style",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/rubocop/ruby-style/0.1.0/rubocop-ruby-style-0.1.0.praypkg",
+      "artifact_hash": "sha256:d4011a9234259df75800a7a421b1f0cd1414100a62335edfb0f7c7a0921e5fb9",
+      "tree_hash": "sha256:f09c327d3c53a77f8222c1af4bdabf1598f456f70e020d0bd6a5066a9b5270be",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance",
+        "skill"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:0e07c7f4848404d6202d7543aea449198e328a399afb2d43619e69972053b90c",
+      "derived_metadata": {
+        "summary": "Community Ruby Style Guide as pray fragment and skill — Agent-facing conversion of rubocop/ruby-style-guide.",
+        "topics": [
+          "references",
+          "ruby",
+          "guide",
+          "style",
+          "that"
+        ],
+        "categories": [
+          "automation",
+          "documentation",
+          "security",
+          "testing"
+        ],
+        "possible_effects": [
+          "clarifies usage",
+          "improves validation",
+          "surfaces trust-sensitive behavior",
+          "reduces manual steps"
+        ],
+        "possible_side_effects": [
+          "may change generated output or managed files"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              45,
+              19,
+              23,
+              59,
+              28,
+              25,
+              20,
+              56,
+              21,
+              49,
+              23,
+              56,
+              21,
+              26,
+              27,
+              14
+            ]
+          }
+        ],
+        "file_count": 30,
+        "character_count": 129041,
+        "token_count": 512
+      }
+    }
+  ]
+}

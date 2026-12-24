@@ -3,4 +3,5 @@
 !.agents/project.md
 Prayfile.lock
 AGENTS.md
-*.praypkg
+/*.praypkg
+!prayers/v1/artifacts/**/*.praypkg

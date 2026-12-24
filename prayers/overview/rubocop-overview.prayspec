@@ -1,8 +1,8 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/getting-started"
+  spec.name = "rubocop/overview"
   spec.version = "0.1.0"
-  spec.summary = "Install pray and consume this catalog from a Prayfile"
-  spec.description = "Consumer install notes for this pray catalog."
+  spec.summary = "Catalog of packages in this repository"
+  spec.description = "Lists packages published by this repository."
   spec.authors = ["Prayfile"]
   spec.maintainers = ["Prayfile"]
   spec.license = "MIT"
@@ -17,7 +17,7 @@ Package::Specification.new do |spec|
     "guidance" => {
       type: "fragment",
       path: "exports/guidance.md",
-      summary: "Install and compose notes"
+      summary: "Catalog of packages"
     }
   }
 end

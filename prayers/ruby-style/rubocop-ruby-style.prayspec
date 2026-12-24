@@ -1,5 +1,5 @@
 Package::Specification.new do |spec|
-  spec.name = "prayfile/ruby-style"
+  spec.name = "rubocop/ruby-style"
   spec.version = "0.1.0"
   spec.summary = "Community Ruby Style Guide as pray fragment and skill"
   spec.description = "Agent-facing conversion of rubocop/ruby-style-guide."

@@ -1,4 +1,4 @@
-# prayfile/overview
+# rubocop/overview
 
 Catalog of packages in this repository
 

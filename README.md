@@ -21,17 +21,17 @@ Use pray 1.33.0 or newer.
 ```prayfile
 prayfile "1"
 
-source "rubocop", git: "https://github.com/Prayfile/rubocop-style-prayers.git", path: "prayers"
+source "rubocop", git: "https://github.com/Prayfile/rubocop-style-prayers.git", distribution: "prayers"
 
 compose "AGENTS.md" do
   pray ".agents/project.md"
-  pray "prayfile/getting-started", "~> 0.1", export: "guidance"
-  pray "prayfile/overview", "~> 0.1", export: "guidance"
-  pray "prayfile/ruby-style", "~> 0.1", export: "guidance"
+  pray "rubocop/getting-started", "~> 0.1", export: "guidance"
+  pray "rubocop/overview", "~> 0.1", export: "guidance"
+  pray "rubocop/ruby-style", "~> 0.1", export: "guidance"
 end
 
 tree ".agents/skills" do
-  pray "prayfile/ruby-style", "~> 0.1", export: "skill"
+  pray "rubocop/ruby-style", "~> 0.1", export: "skill"
 end
 ```
 
@@ -40,15 +40,17 @@ end
 ```prayfile
 prayfile "1"
 
+source "rubocop", path: "../rubocop-style-prayers/prayers"
+
 compose "AGENTS.md" do
   pray ".agents/project.md"
-  pray "prayfile/getting-started", path: "../rubocop-style-prayers/prayers/getting-started", export: "guidance"
-  pray "prayfile/overview", path: "../rubocop-style-prayers/prayers/overview", export: "guidance"
-  pray "prayfile/ruby-style", path: "../rubocop-style-prayers/prayers/ruby-style", export: "guidance"
+  pray "rubocop/getting-started", "~> 0.1", export: "guidance"
+  pray "rubocop/overview", "~> 0.1", export: "guidance"
+  pray "rubocop/ruby-style", "~> 0.1", export: "guidance"
 end
 
 tree ".agents/skills" do
-  pray "prayfile/ruby-style", path: "../rubocop-style-prayers/prayers/ruby-style", export: "skill"
+  pray "rubocop/ruby-style", "~> 0.1", export: "skill"
 end
 ```
 
@@ -61,7 +63,7 @@ pray verify
 
 ## Package catalog
 
-- `prayfile/ruby-style` - Community Ruby Style Guide as pray fragment and skill
+- `rubocop/ruby-style` - Community Ruby Style Guide as pray fragment and skill
 
 ## Develop this repository
 
@@ -71,4 +73,4 @@ pray verify
 pray package
 ```
 
-Source prayers live under `prayers/<name>/`. Git install reads that path source. This repository does not publish a `prayers/v1/` catalog yet.
+Source prayers live under `prayers/<name>/`. Git install reads the published `prayers/v1/` catalog.

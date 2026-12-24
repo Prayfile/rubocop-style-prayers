@@ -1,0 +1,8 @@
+{
+  "spec": "prayfile-distribution-1",
+  "packages": [
+    "rubocop/getting-started",
+    "rubocop/overview",
+    "rubocop/ruby-style"
+  ]
+}

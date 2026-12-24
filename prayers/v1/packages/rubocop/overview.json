@@ -1,0 +1,61 @@
+{
+  "name": "rubocop/overview",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "artifact": "v1/artifacts/rubocop/overview/0.1.0/rubocop-overview-0.1.0.praypkg",
+      "artifact_hash": "sha256:5b998ff49346f1d5d6543104494d2c64fea611cb31db5c08f7efdcf2f854803c",
+      "tree_hash": "sha256:92af71c67b4122ac74486a183cecc7ffa7ee31f16475a428bf80f1c5bb658e69",
+      "yanked": false,
+      "targets": [],
+      "exports": [
+        "guidance"
+      ],
+      "signer": "amkisko",
+      "published_at": 1798128542,
+      "signature": "sha256:ee86645b71984d2ffab51e1fd51b12cc2b5145af568da28d4a6990fe25103924",
+      "derived_metadata": {
+        "summary": "Catalog of packages in this repository — Lists packages published by this repository.",
+        "topics": [
+          "catalog",
+          "fragment",
+          "overview",
+          "rubocop",
+          "ruby"
+        ],
+        "categories": [
+          "general"
+        ],
+        "possible_effects": [
+          "improves package discovery"
+        ],
+        "embeddings": [
+          {
+            "model": "pray-hash-bucket-v1",
+            "vector": [
+              3,
+              1,
+              2,
+              3,
+              2,
+              4,
+              0,
+              1,
+              1,
+              2,
+              0,
+              4,
+              3,
+              2,
+              2,
+              1
+            ]
+          }
+        ],
+        "file_count": 2,
+        "character_count": 295,
+        "token_count": 31
+      }
+    }
+  ]
+}
