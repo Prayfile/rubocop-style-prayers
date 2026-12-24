@@ -1,0 +1,56 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/ruby-style"
+  spec.version = "0.1.0"
+  spec.summary = "Community Ruby Style Guide as pray fragment and skill"
+  spec.description = "Agent-facing conversion of rubocop/ruby-style-guide."
+  spec.authors = ["RuboCop contributors", "Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "CC-BY-3.0"
+  spec.homepage = "https://github.com/Prayfile/rubocop-style-prayers"
+  spec.source_code_uri = "https://github.com/rubocop/ruby-style-guide"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md",
+    "skills/ruby-style/SKILL.md",
+    "skills/ruby-style/references/00-ruby-style-guide.md",
+    "skills/ruby-style/references/01-introduction.md",
+    "skills/ruby-style/references/02-source-code-layout.md",
+    "skills/ruby-style/references/03-naming-conventions.md",
+    "skills/ruby-style/references/04-flow-of-control.md",
+    "skills/ruby-style/references/05-exceptions.md",
+    "skills/ruby-style/references/06-files.md",
+    "skills/ruby-style/references/07-assignment-comparison.md",
+    "skills/ruby-style/references/08-blocks-procs-lambdas.md",
+    "skills/ruby-style/references/09-methods.md",
+    "skills/ruby-style/references/10-classes-modules.md",
+    "skills/ruby-style/references/11-classes-constructors.md",
+    "skills/ruby-style/references/12-comments.md",
+    "skills/ruby-style/references/13-comment-annotations.md",
+    "skills/ruby-style/references/14-magic-comments.md",
+    "skills/ruby-style/references/15-collections.md",
+    "skills/ruby-style/references/16-numbers.md",
+    "skills/ruby-style/references/17-strings.md",
+    "skills/ruby-style/references/18-heredocs.md",
+    "skills/ruby-style/references/19-date-time.md",
+    "skills/ruby-style/references/20-regular-expressions.md",
+    "skills/ruby-style/references/21-percent-literals.md",
+    "skills/ruby-style/references/22-metaprogramming.md",
+    "skills/ruby-style/references/23-api-documentation.md",
+    "skills/ruby-style/references/24-gemfile-and-gemspec.md",
+    "skills/ruby-style/references/25-misc.md",
+    "skills/ruby-style/references/26-tools.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Standing Ruby style principles"
+    },
+    "skill" => {
+      type: "folder",
+      path: "skills/ruby-style",
+      summary: "Sectioned Ruby Style Guide references"
+    }
+  }
+end

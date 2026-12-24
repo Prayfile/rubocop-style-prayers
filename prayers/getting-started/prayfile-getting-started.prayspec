@@ -1,0 +1,23 @@
+Package::Specification.new do |spec|
+  spec.name = "prayfile/getting-started"
+  spec.version = "0.1.0"
+  spec.summary = "Install pray and consume this catalog from a Prayfile"
+  spec.description = "Consumer install notes for this pray catalog."
+  spec.authors = ["Prayfile"]
+  spec.maintainers = ["Prayfile"]
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/Prayfile"
+  spec.source_code_uri = "https://github.com/Prayfile"
+  spec.prayfile_version = ">= 1.27"
+  spec.files = [
+    "README.md",
+    "exports/guidance.md"
+  ]
+  spec.exports = {
+    "guidance" => {
+      type: "fragment",
+      path: "exports/guidance.md",
+      summary: "Install and compose notes"
+    }
+  }
+end

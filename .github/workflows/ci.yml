@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pray:
+    name: pray verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Install pray
+        run: cargo install pray-cli --locked --version 1.33.0
+      - name: Install and verify
+        run: |
+          pray --version
+          pray install
+          pray verify
+          pray package

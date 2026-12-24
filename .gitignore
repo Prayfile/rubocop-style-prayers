@@ -1,2 +1,5 @@
-README.html
-README.pdf
+.pray/
+.agents/
+Prayfile.lock
+AGENTS.md
+*.praypkg

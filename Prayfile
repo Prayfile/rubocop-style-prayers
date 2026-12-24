@@ -1,0 +1,14 @@
+prayfile "1"
+
+source "local", path: "prayers"
+
+compose "AGENTS.md" do
+  pray ".agents/project.md"
+  pray "prayfile/getting-started", path: "prayers/getting-started", export: "guidance"
+  pray "prayfile/overview", path: "prayers/overview", export: "guidance"
+  pray "prayfile/ruby-style", path: "prayers/ruby-style", export: "guidance"
+end
+
+tree ".agents/skills" do
+  pray "prayfile/ruby-style", path: "prayers/ruby-style", export: "skill"
+end
